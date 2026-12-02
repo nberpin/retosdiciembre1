@@ -8,4 +8,4 @@ Implementa la función mensaje_usuario(nombre, edad).
 
 def mensaje_usuario(nombre, edad):
     # TODO: escribe aquí tu solución
-    pass
+    return 0
